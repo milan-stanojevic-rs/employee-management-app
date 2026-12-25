@@ -1,5 +1,7 @@
 # Employee Management
 
+[![CI](https://github.com/milan-stanojevic-rs/employee-management-app/actions/workflows/ci.yml/badge.svg)](https://github.com/milan-stanojevic-rs/employee-management-app/actions/workflows/ci.yml)
+
 Employee Management is a full-stack React and Express application for managing employee records and recording browser-based screen walkthroughs. It supports employee retrieval, creation, salary updates, client-side sorting, and native browser screen sharing and recording.
 
 ## Features
