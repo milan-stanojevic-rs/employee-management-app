@@ -112,7 +112,7 @@ public/
 ## Getting Started
 
 ```bash
-git clone https://github.com/milanNbg/employee-management-app.git
+git clone https://github.com/milan-stanojevic-rs/employee-management-app.git
 cd employee-management-app
 npm install
 npm run dev
